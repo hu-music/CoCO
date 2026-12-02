@@ -1,0 +1,3 @@
+-r requirements.txt
+numpy>=1.25,<2
+essentia-tensorflow==2.1b6.dev1389

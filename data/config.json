@@ -1,0 +1,22 @@
+{
+  "iterations": 40,
+  "max_candidates": 5,
+  "weights": {
+    "key": 8,
+    "tempo": 8,
+    "chord_progression": 8,
+    "rhythmic_intensity": 8,
+    "instrumentation": 8,
+    "mood": 2,
+    "genre": 2
+  },
+  "w_local": 0.1,
+  "w_global": 0.1,
+  "freeze_satisfied": true,
+  "repair_bundle": true,
+  "try_other_attributes": true,
+  "tolerances": {
+    "mood": 0.3,
+    "genre": 0.3
+  }
+}

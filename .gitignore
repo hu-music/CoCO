@@ -1,0 +1,13 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.egg-info/
+models/*.pb
+models/*.onnx
+output/
+.env
+.env.*
+!.env.example
+data/models/
+data/audio/
+data/private_corpus/
